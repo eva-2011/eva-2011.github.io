@@ -6,7 +6,7 @@ a{color:inherit;text-decoration:none}
 img,video{display:block;width:100%}
 .mono{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.02em;text-transform:uppercase}
 .meta{color:var(--mut);margin-bottom:14px}
-.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;padding:18px 4vw;mix-blend-mode:difference;color:#fff;font-weight:500}
+.nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;padding:18px 4vw;background:rgba(242,237,227,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--ink);font-weight:500}
 .nav nav a{margin-left:24px}
 .hero{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;padding:120px 4vw 48px}
 .hero h1{font-size:clamp(44px,8.2vw,140px);line-height:.95;font-weight:900;letter-spacing:-.035em;max-width:14ch}
@@ -80,7 +80,7 @@ footer .meta{color:#a59d90}
 @media (max-width:800px){
  body{font-size:16px}
  .nav nav a{margin-left:14px}
- .hero{min-height:70vh;padding-bottom:32px}
+ .hero{min-height:auto;padding:110px 4vw 32px}
  .slide{height:52vh}
  .project,.cols,.impact,.factlist{grid-template-columns:1fr;gap:28px}
  .project{padding:48px 0}
